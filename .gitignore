@@ -1,3 +1,20 @@
 # Godot 4+ specific ignores
 .godot/
-/android/
+
+# Godot-specific ignores
+*.translation
+
+# Imported files (cache)
+.import/
+
+# Mono / C# specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# Standard .NET build artifacts
+bin/
+obj/
+*.user
+*.suo
+.vs/
